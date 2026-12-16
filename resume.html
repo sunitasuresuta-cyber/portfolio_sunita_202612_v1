@@ -1,0 +1,326 @@
+<!-- HTML5のページです。 / This page uses HTML5. -->
+<!DOCTYPE html>
+<!-- ページの言葉は英語です。日本語なら lang を ja にします。 / Use ja for a Japanese page. -->
+<html lang="en">
+    <!-- ブラウザーに伝える情報をここにまとめます。 / Set up the page here. -->
+    <head>
+        <!-- 日本語も読めるようにします。 / Use UTF-8 for Japanese text too. -->
+        <meta charset="utf-8" />
+        <!-- スマホの画面の幅に合わせます。 / Match the screen width. -->
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <!-- content にページの短い説明を書きます。 / Put a short page summary in content. -->
+        <meta name="description" content="" />
+        <!-- content に作った人の名前を書きます。 / Put the author's name in content. -->
+        <meta name="author" content="" />
+        <!-- ブラウザーのタブに出る名前です。 / Set the browser tab title. -->
+        <title>Personal - Start Bootstrap Template</title>
+        <!-- Favicon-->
+        <!-- タブの小さな画像を選びます。 / Choose the tab icon. -->
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Custom Google font-->
+        <!-- 文字のデザインを早く読みこむために、先に接続します。 / Connect early to load fonts faster. -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <!-- 文字のデザインを早く読みこむために、先に接続します。 / Connect early to load fonts faster. -->
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <!-- 文字の形と太さを読みこみます。 / Load the font and its weights. -->
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
+        <!-- Bootstrap icons-->
+        <!-- アイコンを使うためのCSSです。 / Load the icon styles. -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <!-- 色や大きさを決めるCSSを読みこみます。 / Load the styles for this site. -->
+        <link href="css/styles.css" rel="stylesheet" />
+    </head>
+    <!-- ここから画面に出る部分です。上から下に並べます。 / Stack the page parts from top to bottom. -->
+    <body class="d-flex flex-column h-100 bg-light">
+        <!-- ページの中心になる内容です。 / Start the main content. -->
+        <main class="flex-shrink-0">
+            <!-- Navigation-->
+            <!-- ページを移動するメニューです。広い画面では横に並びます。 / Show the menu in a row on wide screens. -->
+            <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+                <!-- 内容を中央に置き、左右に空きを作ります。 / Center the content and add space on both sides. -->
+                <div class="container px-5">
+                    <!-- サイト名です。クリックするとトップに戻ります。 / Click the site name to go home. -->
+                    <a class="navbar-brand" href="index.html"><span class="fw-bolder text-primary">Start Bootstrap</span></a>
+                    <!-- 小さい画面でメニューを開いたり閉じたりします。 / Open or close the menu on small screens. -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                    <!-- この id とボタンの data-bs-target を合わせます。 / Match this id to the button target. -->
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <!-- メニューのリンクをリストにします。 / Group the menu links in a list. -->
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
+                            <!-- トップページへ移動します。 / Go to the home page. -->
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <!-- 経歴のページへ移動します。 / Go to the resume page. -->
+                            <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+                            <!-- 作品のページへ移動します。 / Go to the projects page. -->
+                            <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                            <!-- お問い合わせのページへ移動します。 / Go to the contact page. -->
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <!-- Page Content-->
+            <!-- 内容を中央に置き、左右に空きを作ります。 / Center the content and add space on both sides. -->
+            <div class="container px-5 my-5">
+                <!-- 文字を中央にそろえます。 / Center the text. -->
+                <div class="text-center mb-5">
+                    <!-- ページで一番大きな見出しです。 / Set the main heading. -->
+                    <h1 class="display-5 fw-bolder mb-0"><span class="text-gradient d-inline">Resume</span></h1>
+                </div>
+                <!-- 列を並べる行です。 / Make a row for the columns. -->
+                <div class="row gx-5 justify-content-center">
+                    <!-- 画面の幅に合わせて列の幅や文字の位置を決めます。 / Adjust the column for the screen size. -->
+                    <div class="col-lg-11 col-xl-9 col-xxl-8">
+                        <!-- Experience Section-->
+                        <!-- 同じテーマの内容をまとめます。 / Group related content. -->
+                        <section>
+                            <!-- 左右に分けて間を広くします。 / Spread items apart. -->
+                            <div class="d-flex align-items-center justify-content-between mb-4">
+                                <!-- この部分の見出しです。 / Give this section a heading. -->
+                                <h2 class="text-primary fw-bolder mb-0">Experience</h2>
+                                <!-- Download resume button-->
+                                <!-- Note: Set the link href target to a PDF file within your project-->
+                                <!-- href の #! を履歴書のPDFの場所に変えます。 / Replace #! with the path to your resume PDF. -->
+                                <a class="btn btn-primary px-4 py-3" href="#!">
+                                    <!-- ダウンロードのマークを出します。 / Show a download icon. -->
+                                    <div class="d-inline-block bi bi-download me-2"></div>
+                                    Download Resume
+                                </a>
+                            </div>
+                            <!-- Experience Card 1-->
+                            <!-- 角が丸く、かげのあるカードを作ります。 / Make a rounded card with a shadow. -->
+                            <div class="card shadow border-0 rounded-4 mb-5">
+                                <!-- カードの中に内容を入れます。p は内側の空きです。 / Add card content. The p class sets padding. -->
+                                <div class="card-body p-5">
+                                    <!-- 列を並べる行です。 / Make a row for the columns. -->
+                                    <div class="row align-items-center gx-5">
+                                        <!-- 画面の幅に合わせて列の幅や文字の位置を決めます。 / Adjust the column for the screen size. -->
+                                        <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                            <!-- 明るい背景をつけ、内側に空きを作ります。 / Add a light background and padding. -->
+                                            <div class="bg-light p-4 rounded-4">
+                                                <!-- いつからいつまでかを書きます。 / Show the start and end dates. -->
+                                                <div class="text-primary fw-bolder mb-2">2019 - Present</div>
+                                                <!-- 仕事や学校の名前を太い字で書きます。 / Show the job title or school in bold. -->
+                                                <div class="small fw-bolder">Web Developer</div>
+                                                <!-- 場所や名前などを小さな字で書きます。 / Show details in small text. -->
+                                                <div class="small text-muted">Stark Industries</div>
+                                                <!-- 場所や名前などを小さな字で書きます。 / Show details in small text. -->
+                                                <div class="small text-muted">Los Angeles, CA</div>
+                                            </div>
+                                        </div>
+                                        <!-- 例の文を自分の経験や学んだことに変えます。 / Describe your work or studies here. -->
+                                        <div class="col-lg-8"><div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus laudantium, voluptatem quis repellendus eaque sit animi illo ipsam amet officiis corporis sed aliquam non voluptate corrupti excepturi maxime porro fuga.</div></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Experience Card 2-->
+                            <!-- 角が丸く、かげのあるカードを作ります。 / Make a rounded card with a shadow. -->
+                            <div class="card shadow border-0 rounded-4 mb-5">
+                                <!-- カードの中に内容を入れます。p は内側の空きです。 / Add card content. The p class sets padding. -->
+                                <div class="card-body p-5">
+                                    <!-- 列を並べる行です。 / Make a row for the columns. -->
+                                    <div class="row align-items-center gx-5">
+                                        <!-- 画面の幅に合わせて列の幅や文字の位置を決めます。 / Adjust the column for the screen size. -->
+                                        <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                            <!-- 明るい背景をつけ、内側に空きを作ります。 / Add a light background and padding. -->
+                                            <div class="bg-light p-4 rounded-4">
+                                                <!-- いつからいつまでかを書きます。 / Show the start and end dates. -->
+                                                <div class="text-primary fw-bolder mb-2">2017 - 2019</div>
+                                                <!-- 仕事や学校の名前を太い字で書きます。 / Show the job title or school in bold. -->
+                                                <div class="small fw-bolder">SEM Specialist</div>
+                                                <!-- 場所や名前などを小さな字で書きます。 / Show details in small text. -->
+                                                <div class="small text-muted">Wayne Enterprises</div>
+                                                <!-- 場所や名前などを小さな字で書きます。 / Show details in small text. -->
+                                                <div class="small text-muted">Gotham City, NY</div>
+                                            </div>
+                                        </div>
+                                        <!-- 例の文を自分の経験や学んだことに変えます。 / Describe your work or studies here. -->
+                                        <div class="col-lg-8"><div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus laudantium, voluptatem quis repellendus eaque sit animi illo ipsam amet officiis corporis sed aliquam non voluptate corrupti excepturi maxime porro fuga.</div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <!-- Education Section-->
+                        <!-- 同じテーマの内容をまとめます。 / Group related content. -->
+                        <section>
+                            <!-- この部分の見出しです。 / Give this section a heading. -->
+                            <h2 class="text-secondary fw-bolder mb-4">Education</h2>
+                            <!-- Education Card 1-->
+                            <!-- 角が丸く、かげのあるカードを作ります。 / Make a rounded card with a shadow. -->
+                            <div class="card shadow border-0 rounded-4 mb-5">
+                                <!-- カードの中に内容を入れます。p は内側の空きです。 / Add card content. The p class sets padding. -->
+                                <div class="card-body p-5">
+                                    <!-- 列を並べる行です。 / Make a row for the columns. -->
+                                    <div class="row align-items-center gx-5">
+                                        <!-- 画面の幅に合わせて列の幅や文字の位置を決めます。 / Adjust the column for the screen size. -->
+                                        <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                            <!-- 明るい背景をつけ、内側に空きを作ります。 / Add a light background and padding. -->
+                                            <div class="bg-light p-4 rounded-4">
+                                                <!-- いつからいつまでかを書きます。 / Show the start and end dates. -->
+                                                <div class="text-secondary fw-bolder mb-2">2015 - 2017</div>
+                                                <!-- 下の空きの大きさを決めます。 / Set the space below. -->
+                                                <div class="mb-2">
+                                                    <!-- 仕事や学校の名前を太い字で書きます。 / Show the job title or school in bold. -->
+                                                    <div class="small fw-bolder">Barnett College</div>
+                                                    <!-- 場所や名前などを小さな字で書きます。 / Show details in small text. -->
+                                                    <div class="small text-muted">Fairfield, NY</div>
+                                                </div>
+                                                <!-- 学んだことをななめの字で出します。 / Show study details in italics. -->
+                                                <div class="fst-italic">
+                                                    <!-- 場所や名前などを小さな字で書きます。 / Show details in small text. -->
+                                                    <div class="small text-muted">Master's</div>
+                                                    <!-- 場所や名前などを小さな字で書きます。 / Show details in small text. -->
+                                                    <div class="small text-muted">Web Development</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- 例の文を自分の経験や学んだことに変えます。 / Describe your work or studies here. -->
+                                        <div class="col-lg-8"><div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus laudantium, voluptatem quis repellendus eaque sit animi illo ipsam amet officiis corporis sed aliquam non voluptate corrupti excepturi maxime porro fuga.</div></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Education Card 2-->
+                            <!-- 角が丸く、かげのあるカードを作ります。 / Make a rounded card with a shadow. -->
+                            <div class="card shadow border-0 rounded-4 mb-5">
+                                <!-- カードの中に内容を入れます。p は内側の空きです。 / Add card content. The p class sets padding. -->
+                                <div class="card-body p-5">
+                                    <!-- 列を並べる行です。 / Make a row for the columns. -->
+                                    <div class="row align-items-center gx-5">
+                                        <!-- 画面の幅に合わせて列の幅や文字の位置を決めます。 / Adjust the column for the screen size. -->
+                                        <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                            <!-- 明るい背景をつけ、内側に空きを作ります。 / Add a light background and padding. -->
+                                            <div class="bg-light p-4 rounded-4">
+                                                <!-- いつからいつまでかを書きます。 / Show the start and end dates. -->
+                                                <div class="text-secondary fw-bolder mb-2">2011 - 2015</div>
+                                                <!-- 下の空きの大きさを決めます。 / Set the space below. -->
+                                                <div class="mb-2">
+                                                    <!-- 仕事や学校の名前を太い字で書きます。 / Show the job title or school in bold. -->
+                                                    <div class="small fw-bolder">ULA</div>
+                                                    <!-- 場所や名前などを小さな字で書きます。 / Show details in small text. -->
+                                                    <div class="small text-muted">Los Angeles, CA</div>
+                                                </div>
+                                                <!-- 学んだことをななめの字で出します。 / Show study details in italics. -->
+                                                <div class="fst-italic">
+                                                    <!-- 場所や名前などを小さな字で書きます。 / Show details in small text. -->
+                                                    <div class="small text-muted">Undergraduate</div>
+                                                    <!-- 場所や名前などを小さな字で書きます。 / Show details in small text. -->
+                                                    <div class="small text-muted">Computer Science</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- 例の文を自分の経験や学んだことに変えます。 / Describe your work or studies here. -->
+                                        <div class="col-lg-8"><div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus laudantium, voluptatem quis repellendus eaque sit animi illo ipsam amet officiis corporis sed aliquam non voluptate corrupti excepturi maxime porro fuga.</div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <!-- Divider-->
+                        <!-- 内側に空きを作ります。 / Add space inside. -->
+                        <div class="pb-5"></div>
+                        <!-- Skills Section-->
+                        <!-- 同じテーマの内容をまとめます。 / Group related content. -->
+                        <section>
+                            <!-- Skillset Card-->
+                            <!-- 角が丸く、かげのあるカードを作ります。 / Make a rounded card with a shadow. -->
+                            <div class="card shadow border-0 rounded-4 mb-5">
+                                <!-- カードの中に内容を入れます。p は内側の空きです。 / Add card content. The p class sets padding. -->
+                                <div class="card-body p-5">
+                                    <!-- Professional skills list-->
+                                    <!-- 下の空きの大きさを決めます。 / Set the space below. -->
+                                    <div class="mb-5">
+                                        <!-- 横に並べて、高さの中央にそろえます。 / Line up items and center them vertically. -->
+                                        <div class="d-flex align-items-center mb-4">
+                                            <!-- 色のついた四角の中にアイコンを置きます。 / Put an icon in a colored box. -->
+                                            <div class="feature bg-primary bg-gradient-primary-to-secondary text-white rounded-3 me-3"><i class="bi bi-tools"></i></div>
+                                            <!-- 小さなグループの見出しです。 / Name this group. -->
+                                            <h3 class="fw-bolder mb-0"><span class="text-gradient d-inline">Professional Skills</span></h3>
+                                        </div>
+                                        <!-- 幅768pxから、1行に3つ並べます。 / Show three items per row from 768px. -->
+                                        <div class="row row-cols-1 row-cols-md-3 mb-4">
+                                            <!-- スキルを1つ書きます。高さをそろえます。 / Name one skill and match the row height. -->
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">SEO/SEM Marketing</div></div>
+                                            <!-- スキルを1つ書きます。高さをそろえます。 / Name one skill and match the row height. -->
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Statistical Analysis</div></div>
+                                            <!-- スキルを1つ書きます。高さをそろえます。 / Name one skill and match the row height. -->
+                                            <div class="col"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Web Development</div></div>
+                                        </div>
+                                        <!-- 幅768pxから、1行に3つ並べます。 / Show three items per row from 768px. -->
+                                        <div class="row row-cols-1 row-cols-md-3">
+                                            <!-- スキルを1つ書きます。高さをそろえます。 / Name one skill and match the row height. -->
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Network Security</div></div>
+                                            <!-- スキルを1つ書きます。高さをそろえます。 / Name one skill and match the row height. -->
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Adobe Software Suite</div></div>
+                                            <!-- スキルを1つ書きます。高さをそろえます。 / Name one skill and match the row height. -->
+                                            <div class="col"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">User Interface Design</div></div>
+                                        </div>
+                                    </div>
+                                    <!-- Languages list-->
+                                    <!-- 下の空きの大きさを決めます。 / Set the space below. -->
+                                    <div class="mb-0">
+                                        <!-- 横に並べて、高さの中央にそろえます。 / Line up items and center them vertically. -->
+                                        <div class="d-flex align-items-center mb-4">
+                                            <!-- 色のついた四角の中にアイコンを置きます。 / Put an icon in a colored box. -->
+                                            <div class="feature bg-primary bg-gradient-primary-to-secondary text-white rounded-3 me-3"><i class="bi bi-code-slash"></i></div>
+                                            <!-- 小さなグループの見出しです。 / Name this group. -->
+                                            <h3 class="fw-bolder mb-0"><span class="text-gradient d-inline">Languages</span></h3>
+                                        </div>
+                                        <!-- 幅768pxから、1行に3つ並べます。 / Show three items per row from 768px. -->
+                                        <div class="row row-cols-1 row-cols-md-3 mb-4">
+                                            <!-- スキルを1つ書きます。高さをそろえます。 / Name one skill and match the row height. -->
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">HTML</div></div>
+                                            <!-- スキルを1つ書きます。高さをそろえます。 / Name one skill and match the row height. -->
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">CSS</div></div>
+                                            <!-- スキルを1つ書きます。高さをそろえます。 / Name one skill and match the row height. -->
+                                            <div class="col"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">JavaScript</div></div>
+                                        </div>
+                                        <!-- 幅768pxから、1行に3つ並べます。 / Show three items per row from 768px. -->
+                                        <div class="row row-cols-1 row-cols-md-3">
+                                            <!-- スキルを1つ書きます。高さをそろえます。 / Name one skill and match the row height. -->
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Python</div></div>
+                                            <!-- スキルを1つ書きます。高さをそろえます。 / Name one skill and match the row height. -->
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Ruby</div></div>
+                                            <!-- スキルを1つ書きます。高さをそろえます。 / Name one skill and match the row height. -->
+                                            <div class="col"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Node.js</div></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- Footer-->
+        <!-- ページの下に名前やリンクを置きます。 / Put credits and links at the bottom. -->
+        <footer class="bg-white py-4 mt-auto">
+            <!-- 内容を中央に置き、左右に空きを作ります。 / Center the content and add space on both sides. -->
+            <div class="container px-5">
+                <!-- 列を並べる行です。 / Make a row for the columns. -->
+                <div class="row align-items-center justify-content-between flex-column flex-sm-row">
+                    <!-- サイト名と年を書きます。 / Show the site name and year. -->
+                    <div class="col-auto"><div class="small m-0">Copyright &copy; Your Website 2023</div></div>
+                    <!-- 中の文字に合わせて幅を決めます。 / Fit the column to its content. -->
+                    <div class="col-auto">
+                        <!-- 仮のリンクです。#! を行き先のURLに変えます。 / Replace #! with the destination URL. -->
+                        <a class="small" href="#!">Privacy</a>
+                        <!-- リンクの間に点を入れます。 / Separate links with a dot. -->
+                        <span class="mx-1">&middot;</span>
+                        <!-- 仮のリンクです。#! を行き先のURLに変えます。 / Replace #! with the destination URL. -->
+                        <a class="small" href="#!">Terms</a>
+                        <!-- リンクの間に点を入れます。 / Separate links with a dot. -->
+                        <span class="mx-1">&middot;</span>
+                        <!-- 仮のリンクです。#! を行き先のURLに変えます。 / Replace #! with the destination URL. -->
+                        <a class="small" href="#!">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Bootstrap core JS-->
+        <!-- メニューを開くためのBootstrapを読みこみます。 / Load Bootstrap to open and close the menu. -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <!-- 自分で書くJavaScriptを読みこみます。 / Load your own JavaScript. -->
+        <script src="js/scripts.js"></script>
+    </body>
+</html>
